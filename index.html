@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTHENTIC ARTS</title>
+    <link rel="stylesheet" href="styles-new.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="hamburger-menu" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <h1>Authentic Arts</h1>
+            </div>
+	    <div class="theme-toggle" id="themeToggle" style="cursor: pointer; margin: 0 15px; font-size: 1.2rem;">
+    		<i class="fas fa-moon"></i>
+	    </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+            <div class="cart-icon" onclick="window.location.href='cart.html'">
+                <div class="cart-hexagon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">Authentic Arts</h1>
+        <p class="hero-subtitle">You need art, we got you covered.</p>
+    </div>
+    <div class="hero-image">
+        <img src="Authentic_Arts_Theme.jpeg" alt="Theme Art" style="width: 100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+    </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+    <div class="container">
+        <h2 class="section-title">Explore Our Collections</h2>
+        <div class="gallery-grid">
+            
+            <a href="paintings.html" class="collection-card">
+                <div class="collection-image" style="background: #f0f0f0;">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <div class="collection-info">
+                    <h3>Paintings</h3>
+                    <p>Oil, Acrylic, and Watercolor</p>
+                </div>
+            </a>
+
+            <a href="digital-art.html" class="collection-card">
+                <div class="collection-image" style="background: #eef2ff;">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="collection-info">
+                    <h3>Digital Art</h3>
+                    <p>Modern Design Art Illustrations & Concepts</p>
+                </div>
+            </a>
+
+            <a href="photography.html" class="collection-card">
+                <div class="collection-image" style="background: #fff5f5;">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <div class="collection-info">
+                    <h3>Photography</h3>
+                    <p>Urban, Nature, and Portrait photos</p>
+                </div>
+            </a>
+
+            <a href="stickers.html" class="collection-card">
+                <div class="collection-image" style="background: #f0fff4;">
+                    <i class="fas fa-sticky-note"></i>
+                </div>
+                <div class="collection-info">
+                    <h3>Stickers</h3>
+                    <p>For Laptops, Phones & More</p>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Authentic Arts</h2>
+                    <p>Founded in 2024, Authentic Arts has become a premier destination for contemporary art enthusiasts. This is the place we showcase the work of emerging and established artists from the local region and around the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                   <p>Phone: +(254) 742 622 116</p>
+                   <p>Email: authentic.arts2025@gmail.com</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AUTHENTIC ARTS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

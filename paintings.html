@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paintings | Authentic Arts</title> <link rel="stylesheet" href="styles-new.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="collection-page" data-category="paintings">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center;">
+                    <i class="fas fa-arrow-left" style="margin-right: 15px;"></i>
+                    <h1>Paintings</h1>
+                </a>
+            </div>
+	    <div class="search-container">
+    		<input type="text" id="globalSearch" placeholder="Search for art..." onkeyup="handleSearch(event)">
+    		<i class="fas fa-search search-icon"></i>
+	    </div>
+            <div class="cart-icon" onclick="window.location.href='cart.html'">
+                <div class="cart-hexagon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="collection-header">
+        <div class="container">
+            <h1 id="collection-title">Paintings</h1> <p id="collection-desc">Original oil and acrylic works on canvas.</p>
+        </div>
+    </header>
+
+    <section class="items-grid-section">
+        <div class="container">
+            <div class="gallery-grid" id="collectionGrid">
+                </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AUTHENTIC ARTS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

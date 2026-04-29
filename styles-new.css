@@ -1,0 +1,533 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- The Atmospheric Theme --- */
+/* 1. Define Variables */
+:root {
+    --bg-color: #f4f7fa;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --nav-bg: #ffffff;
+    --border-color: #eeeeee;
+}
+
+/* 2. Apply Dark Variables when class is present */
+:root.dark-theme, body.dark-theme {
+    --bg-color: #121212 !important;
+    --card-bg: #1e1e1e !important;
+    --text-color: #f0f0f0 !important;
+    --nav-bg: #1a1a1a !important;
+    --border-color: #333333 !important;
+}
+
+/* 3. Force the backgrounds to listen to the variables */
+html, body {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+}
+
+/* Fix for the "Invisible Text" in your sections */
+section, 
+.contact-section, 
+.about-section, 
+.gallery-section, 
+.contact-form,
+.navbar {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+}
+
+/* Fix for input fields */
+input, textarea {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+/* Fix for all text headers */
+h1, h2, h3, h4, p, span, a.nav-link {
+    color: var(--text-color) !important;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Typography */
+h1, h2, h3 {
+    color: var(--text-color) !important;
+    margin-bottom: 1rem;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--text-color) !important;
+    margin-bottom: 2rem;
+}
+
+/* Collection Card Styling */
+.collection-card {
+    text-decoration: none;
+    color: inherit;
+    background-color: var(--card-bg) !important;
+    border: 1px solid #eee;
+    border-color: var(--border-color) !important;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 1.5rem;
+}
+
+.collection-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    border-color: var(--border-color) !important;
+}
+
+.collection-image {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: #007bff;
+    margin-bottom: 1rem;
+    background: #f8f9fa; /* Light gray for placeholder icon area */
+}
+
+/* --- SUB-PAGE HEADER STYLES --- */
+.collection-header {
+    padding: 4rem 0 2rem;
+    text-align: center;
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    margin-top: 60px; /* Offset for the fixed navbar */
+}
+
+.collection-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.collection-info p {
+    font-size: 0.9rem;
+    color: var(--text-color) !important;
+}
+
+/* Responsiveness for the Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 20px 0;
+}
+
+/* Navigation */
+.navbar {
+    background: var(--nav-bg);
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.hamburger-menu {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    cursor: pointer;
+    color: var(--text-color) !important;
+}
+
+.nav-logo h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-color) !important;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333; /* Removed Blue color, made professional */
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #007bff;
+}
+
+/* Fix active nav link styling */
+.nav-link.active {
+    color: #007bff !important;
+    font-weight: 600;
+    border-bottom: 2px solid #007bff;
+}
+
+.search-container {
+    position: relative;
+    margin: 0 15px;
+    flex: 1;
+    max-width: 250px;
+}
+
+#globalSearch {
+    width: 100%;
+    padding: 8px 35px 8px 12px;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-color) !important;
+    pointer-events: none;
+}
+
+.cart-hexagon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cart-badge {
+    background-color: #ff4757; /* Eye-catching red */
+    color: var(--text-color) !important;
+    font-size: 0.7rem;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    border: 2px solid #fff;
+}
+
+/* Cart Page Specifics */
+.cart-item {
+    display: flex;
+    align-items: center;
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.cart-item-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.cart-item-info {
+    flex-grow: 1;
+}
+
+.remove-item {
+    color: #ff4757;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 0.9rem;
+}
+
+.cart-summary {
+    max-width: 500px;
+    margin-left: auto;
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+/* Hero Section (Responsiveness) */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6rem 2rem;
+    gap: 2rem;
+    min-height: 80vh;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.hero-theme-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #ffffff 0%, #e9f2ff 100%);
+    overflow: hidden;
+}
+
+.hero-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.cta-button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #0056b3;
+}
+
+.hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 500px;
+}
+
+
+
+/* Removed unneeded placeholder styling */
+
+/* Gallery Section (Responsive structure is in the dynamic loading JS) */
+.gallery-section {
+    padding: 6rem 0;
+}
+
+/* Define the refined responsive dynamic grid */
+.gallery-grid {
+    display: grid;
+    /* This ensures cards adapt professionally without break points */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.artwork-card {
+    border: 1px solid #e0e0e0;
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.artwork-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.artwork-info {
+    padding: 1.5rem;
+}
+
+/* About Section (Responsiveness) */
+.about-section {
+    padding: 6rem 0;
+    background-color: var(--bg-color) !important;
+}
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+
+.about-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+.about-image {
+    flex: 1;
+    max-width: 500px;
+}
+
+
+/* Contact Section (Responsiveness) */
+.contact-section {
+    padding: 6rem 0;
+}
+
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+}
+
+.contact-info {
+    flex: 1;
+    max-width: 400px;
+}
+
+.contact-form {
+    flex: 1;
+    max-width: 600px;
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.submit-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Footer (Responsiveness) */
+.footer {
+    background-color: #111 !important;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+/* Smooth scrolling for all anchors */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Responsive Overrides (For elements that can't be handled by Flexbox/Grid alone) */
+@media (max-width: 768px) {
+    /* Hide nav menu for mobile (hamburger behavior) */
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: var(--card-bg) !important;
+        padding: 2rem;
+        border-top: 1px solid #e0e0e0;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    /* Refine Hero Section for mobile */
+    .hero {
+        flex-direction: column;
+        padding: 4rem 1rem;
+        text-align: center;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        margin-top: 2rem;
+    }
+
+    /* Refine About Section for mobile */
+    .about-content {
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    /* Refine Contact Section for mobile */
+    .contact-content {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .contact-form {
+        max-width: 100%;
+    }
+}
